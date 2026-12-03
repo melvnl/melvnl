@@ -32,8 +32,8 @@
 
 <!--START_SECTION:activity-->
 
-1. 💪 Opened PR [#2](https://github.com/melvnl/agent-skills/pull/2) in [melvnl/agent-skills](https://github.com/melvnl/agent-skills)
-2. 🎉 Merged PR [#1](https://github.com/melvnl/agent-skills/pull/1) in [melvnl/agent-skills](https://github.com/melvnl/agent-skills)
+1. 🎉 Merged PR [#2](https://github.com/melvnl/agent-skills/pull/2) in [melvnl/agent-skills](https://github.com/melvnl/agent-skills)
+2. 💪 Opened PR [#2](https://github.com/melvnl/agent-skills/pull/2) in [melvnl/agent-skills](https://github.com/melvnl/agent-skills)
 <!--END_SECTION:activity-->
 
 ### :newspaper_roll: Blog posts
